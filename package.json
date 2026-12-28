@@ -6,6 +6,27 @@
   "exports": {
     ".": "./src/validator.js"
   },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "json",
+    "validation",
+    "schema",
+    "zero-dependency",
+    "esm",
+    "runtime-validation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ariaesm/json-schema-lite.git"
+  },
+  "homepage": "https://github.com/ariaesm/json-schema-lite#readme",
+  "bugs": {
+    "url": "https://github.com/ariaesm/json-schema-lite/issues"
+  },
   "scripts": {
     "test": "node --test tests/*.test.js"
   },
